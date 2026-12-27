@@ -14,6 +14,7 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm run demo
+      - run: npm run demo:classics
       - run: npm test
       - run: npm run check:db
       - run: node checks/stdio.mjs

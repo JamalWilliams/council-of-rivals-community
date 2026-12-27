@@ -22,6 +22,12 @@ npm run demo
 
 The demo creates an in-memory Postgres database with pgvector, replays the schema, inserts the two fictional profiles and reads their principles as a reviewer. Expect the question and both perspectives above, each with a source and a generated ID. The database disappears when the command exits. After installation, the demo needs no network, Docker, account, credentials or language model.
 
+## Try a historical board
+
+Run `npm run demo:classics` to examine the same decision through three historical works. Marcus Aurelius asks who bears the cost, Sun Tzu examines timing and resources, and Niccolò Machiavelli considers who can speak candidly. Each of the nine original summaries has a passage reference and a decision question.
+
+The [reading guide and installation instructions](docs/classics.md) link to the public-domain U.S. editions, explain the interpretations and show how to use the profiles with MCP. This demo runs offline and leaves your board unchanged.
+
 ## Choose a review
 
 | Mode | What you get | Where the data goes |

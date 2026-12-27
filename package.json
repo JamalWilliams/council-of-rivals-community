@@ -9,6 +9,7 @@
     "check:db": "node checks/database.mjs",
     "dev": "tsx src/index.ts",
     "seed": "tsx src/scripts/seed.ts",
+    "demo:classics": "node --import tsx examples/demo.ts --classics",
     "demo": "node --import tsx examples/demo.ts"
   },
   "keywords": [

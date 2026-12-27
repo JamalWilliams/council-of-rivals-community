@@ -5,6 +5,7 @@ Start from a fresh checkout with Node.js 22.12+ and npm. Use a short-lived branc
 ```sh
 npm ci
 npm run demo
+npm run demo:classics
 npm run typecheck
 npm test
 npm run check:db
