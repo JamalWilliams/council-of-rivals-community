@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Evidence reviewer",
+    "slug": "evidence-reviewer",
+    "bio": "Fictional workshop role.",
+    "category": "Architect",
+    "tags": [
+      "First Principles"
+    ],
+    "is_board_default": true,
+    "logic_blocks": [
+      {
+        "principle": "Test the assumption",
+        "content": "What would disprove the most important assumption?",
+        "era": "Example",
+        "fidelity": 1
+      }
+    ]
+  },
+  {
+    "name": "Capacity planner",
+    "slug": "capacity-planner",
+    "bio": "Fictional workshop role.",
+    "category": "Strategist",
+    "tags": [
+      "Systems Thinking"
+    ],
+    "is_board_default": true,
+    "logic_blocks": [
+      {
+        "principle": "Identify displaced work",
+        "content": "Which existing commitment would lose time if this succeeds?",
+        "era": "Example",
+        "fidelity": 1
+      }
+    ]
+  }
+]
