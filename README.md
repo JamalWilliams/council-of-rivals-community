@@ -1,3 +1,5 @@
+![Council of Rivals — two engraved profiles facing each other across a star](docs/assets/council-of-rivals.png)
+
 # Council of Rivals
 
 Bring a decision to a small panel of perspectives. Council of Rivals stores the principles behind each perspective in Postgres and makes them available to an AI assistant through the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/).
